@@ -14,23 +14,23 @@
     * src/lemon/time_measure.h
 
 2. Removed 10 files from `src/lemon` which used external dependencies for solving LP problems.
- * file : cbc.cc
-   brief: Implementation of the CBC MIP solver interface.
- * file : cbc.h
-   brief: Header of the LEMON-CBC MIP solver interface.
- * file : clp.cc
-   brief: Implementation of the COIN-OR LP solver interface
- * file : clp.h
-   brief: Header of the COIN-OR LP solver interface.
- * file : cplex.cc
-   brief: Implementation of the LEMON-CPLEX lp solver interface.
- * file : cplex.h
-   brief: Header of the LEMON-CPLEX lp solver interface.
- * file : glpk.cc
-   brief: Implementation of the LEMON GLPK LP and MIP solver interface.
- * file : glpk.h
-   brief: Header of the LEMON-GLPK lp solver interface.
- * file : soplex.cc
-   brief: Implementation of the LEMON-SOPLEX lp solver interface.
- * file : soplex.h
-   brief: Header of the LEMON-SOPLEX lp solver interface.
+ * *file* : cbc.cc
+ * *brief*: Implementation of the CBC MIP solver interface.
+ * *file*  : cbc.h
+ * *brief*: Header of the LEMON-CBC MIP solver interface.
+ * *file*  : clp.cc
+ * *brief*: Implementation of the COIN-OR LP solver interface
+ * *file* : clp.h
+ * *brief*: Header of the COIN-OR LP solver interface.
+ * *file* : cplex.cc
+ * *brief*: Implementation of the LEMON-CPLEX lp solver interface.
+ * *file* : cplex.h
+ * *brief*: Header of the LEMON-CPLEX lp solver interface.
+ * *file* : glpk.cc
+ * *brief*: Implementation of the LEMON GLPK LP and MIP solver interface.
+ * *file* : glpk.h
+ * *brief*: Header of the LEMON-GLPK lp solver interface.
+ * *file* : soplex.cc
+ * *brief*: Implementation of the LEMON-SOPLEX lp solver interface.
+ * *file* : soplex.h
+ * *brief*: Header of the LEMON-SOPLEX lp solver interface.
